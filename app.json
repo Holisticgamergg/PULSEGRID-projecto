@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "PulseGrid Móvil",
+    "slug": "pulsegrid-movil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "pulsegrid",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pulsegrid.movil"
+    },
+    "android": {
+      "package": "com.pulsegrid.movil",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    }
+  }
+}
